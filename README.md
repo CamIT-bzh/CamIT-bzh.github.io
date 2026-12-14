@@ -1,7 +1,7 @@
 # Portfolio — Camille Nicolas · Expert Cybersécurité (O'clock, RNCP 37680)
 
 Site vitrine en **HTML / CSS / JavaScript purs** (aucune installation nécessaire).
-Sections : Accueil, À propos, Compétences, Projets, Parcours, Stage, Contact.
+Sections : Accueil, À propos, Compétences, Certifications, Projets, Parcours, Stage, Contact.
 
 ## Voir le site
 
