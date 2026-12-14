@@ -1,4 +1,4 @@
-# Portfolio — Administrateur Systèmes & Réseaux (option Cybersécurité)
+# Portfolio — Camille Nicolas · Expert Cybersécurité (O'clock, RNCP 37680)
 
 Site vitrine en **HTML / CSS / JavaScript purs** (aucune installation nécessaire).
 Sections : Accueil, À propos, Compétences, Projets, Parcours, Services, Contact.
@@ -22,7 +22,7 @@ Pour ajuster ensuite, modifiez `index.html` :
 
 - Le texte « À propos » et la timeline du parcours avec vos expériences précises
 - Les descriptions des projets (catégories `systemes` / `reseaux` / `securite`, séparées par des espaces)
-- Les niveaux des barres de compétences (`data-level="80"` → pourcentage voulu)
+- Les barres de compétences, qui représentent le volume horaire des modules O'clock (`data-level` proportionnel à la durée du module)
 - Vos liens de projets en dur (actuellement dirigés vers le profil GitHub)
 
 Couleurs du thème : variables en haut de `style.css` (`--accent`, `--accent-2`…).

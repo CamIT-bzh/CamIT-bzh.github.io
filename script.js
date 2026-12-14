@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
     "$ cat specialisation.txt",
     "=> Cybersécurité : pare-feu, durcissement, VPN",
     "$ ls competences/",
-    "linux  windows-server  reseaux  scripting",
+    "windows-server  linux  reseaux  proxmox  docker",
     "$ ./statut",
     "=> En formation chez O'clock — Brest (29)",
     "$ echo \"Bienvenue sur mon portfolio !\""
