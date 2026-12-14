@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Camille NICOLAS (Brest, 29) — Administrateur Systèmes & Réseaux, option Cybersécurité, en reconversion professionnelle, en formation chez O'clock.">
+  <title>Camille NICOLAS — Administrateur Systèmes &amp; Réseaux | Cybersécurité</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="logo" href="#accueil">&gt;_ <span>Camille Nicolas</span></a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#a-propos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a class="btn btn-nav" href="#contact">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= ACCUEIL / HERO ================= -->
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="badge">● En reconversion — Formation Administration Systèmes &amp; Réseaux</p>
+          <h1>Bonjour, je suis <span class="accent">Camille Nicolas</span></h1>
+          <h2 class="hero-title">Administrateur Systèmes &amp; Réseaux<br><span class="accent-2">option Cybersécurité</span></h2>
+          <p class="hero-desc">
+            En reconversion professionnelle vers l'administration des systèmes et des réseaux,
+            avec une spécialisation en cybersécurité. Je me forme chez <strong>O'clock</strong> et je
+            pratique sur mon homelab. Je vis à <strong>Brest (29)</strong> et j'apprends à installer, configurer,
+            sécuriser et dépanner des infrastructures — en lab comme sur le terrain.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+            <a class="btn btn-ghost" href="#contact">Me contacter</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/CamIT-bzh" target="_blank" rel="noopener" aria-label="GitHub de Camille Nicolas">GitHub</a>
+            <a href="https://www.linkedin.com/in/camille-nicolas-95bba0124" target="_blank" rel="noopener" aria-label="LinkedIn de Camille Nicolas">LinkedIn</a>
+            <a href="mailto:camille.it@proton.me" aria-label="E-mail de Camille Nicolas">E-mail</a>
+          </div>
+        </div>
+
+        <!-- Fenêtre terminal décorative (effet tapé en JS) -->
+        <div class="terminal reveal" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="terminal-title">lab@sysadmin:~</span>
+          </div>
+          <pre class="terminal-body"><code id="terminalText"></code><span class="cursor">▌</span></pre>
+        </div>
+      </div>
+
+      <div class="container hero-stats">
+        <div class="stat reveal"><strong>O'clock</strong><span>Formation Sys. &amp; Réseaux</span></div>
+        <div class="stat reveal"><strong>Homelab Proxmox</strong><span>Lab personnel · Virtualisation</span></div>
+        <div class="stat reveal"><strong>Cybersécurité</strong><span>Option de spécialisation</span></div>
+        <div class="stat reveal"><strong>Brest (29)</strong><span>Ouvert aux opportunités</span></div>
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS ================= -->
+    <section class="section" id="a-propos">
+      <div class="container">
+        <p class="section-tag reveal">// À propos</p>
+        <h2 class="section-title reveal">D'où je viens, où je vais</h2>
+
+        <div class="about-grid">
+          <div class="reveal">
+            <p>
+              En reconversion professionnelle, je me forme chez <strong>O'clock</strong> à l'administration
+              des systèmes et des réseaux, avec une spécialisation en <strong>cybersécurité</strong>.
+            </p>
+            <p>
+              Ce qui me motive : comprendre comment les systèmes communiquent, les rendre fiables,
+              et les protéger. J'aime le diagnostic méthodique, le travail en lab, la documentation,
+              et le fait d'apprendre en pratiquant.
+            </p>
+            <p>
+              Mes projets personnels — <strong>montage PC</strong>, mise en place d'un <strong>homelab sous
+              Proxmox</strong> et <strong>création de sites web</strong> — m'ont confirmé ce choix : assembler,
+              virtualiser, configurer et sécuriser, c'est là que je veux travailler. Je vis à Brest (29)
+              et je cherche à mettre ces compétences en pratique dans un environnement professionnel.
+            </p>
+            <a class="btn btn-primary" href="#contact">Discuter d'une opportunité</a>
+          </div>
+
+          <aside class="card info-card reveal">
+            <h3>Informations rapides</h3>
+            <ul class="info-list">
+              <li><span>Nom</span><strong>Camille Nicolas</strong></li>
+              <li><span>Localisation</span><strong>Brest (29), France</strong></li>
+              <li><span>Formation</span><strong>O'clock — Admin. Systèmes &amp; Réseaux, option Cybersécurité</strong></li>
+              <li><span>Statut</span><strong>En formation</strong></li>
+              <li><span>Recherche</span><strong>Ouvert aux opportunités</strong></li>
+              <li><span>Centres d'intérêt</span><strong>Homelab, Proxmox, montage PC, veille cyber</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPÉTENCES ================= -->
+    <section class="section section-alt" id="competences">
+      <div class="container">
+        <p class="section-tag reveal">// Compétences</p>
+        <h2 class="section-title reveal">Ce que je sais faire (et j'apprends encore)</h2>
+        <p class="section-intro reveal">Compétences développées en formation chez O'clock et renforcées par mes projets personnels : homelab, Proxmox, montage PC et création de sites web.</p>
+
+        <!-- Niveaux indicatifs (data-level) : ajustez selon votre progression -->
+        <div class="skills-bars reveal">
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Administration Linux (Debian / Ubuntu)</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar"><span data-level="80"></span></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Windows &amp; Windows Server / Active Directory</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar"><span data-level="70"></span></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Réseaux TCP/IP — DNS, DHCP, routage, VLAN</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar"><span data-level="75"></span></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Cybersécurité — pare-feu, durcissement, VPN, logs</span><span class="skill-pct">65%</span></div>
+            <div class="skill-bar"><span data-level="65"></span></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Scripting Bash / PowerShell</span><span class="skill-pct">60%</span></div>
+            <div class="skill-bar"><span data-level="60"></span></div>
+          </div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-head"><span>Virtualisation (Proxmox VE, VirtualBox, VMware)</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar"><span data-level="70"></span></div>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-icon">SYS</div>
+            <h3>Systèmes</h3>
+            <p>Installation et administration Linux &amp; Windows Server, utilisateurs, services, mises à jour, sauvegardes. Montage et installation de PC.</p>
+            <ul class="tags"><li>Linux</li><li>Windows Server</li><li>Proxmox VE</li><li>Montage PC</li></ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">NET</div>
+            <h3>Réseaux</h3>
+            <p>Adressage IP, segmentation VLAN, DNS/DHCP, routage et commutation, diagnostic de connectivité.</p>
+            <ul class="tags"><li>TCP/IP</li><li>VLAN</li><li>DNS / DHCP</li><li>Wireshark</li></ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">SEC</div>
+            <h3>Cybersécurité</h3>
+            <p>Durcissement de systèmes, règles de pare-feu, SSH sécurisé, principe du moindre privilège, analyse de logs.</p>
+            <ul class="tags"><li>Firewall</li><li>SSH</li><li>VPN</li><li>Veille cyber</li></ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon">OPS</div>
+            <h3>Support &amp; méthode</h3>
+            <p>Diagnostic structuré, documentation claire, assistance utilisateurs, automatisation par scripts.</p>
+            <ul class="tags"><li>Diagnostic</li><li>Bash</li><li>PowerShell</li><li>Documentation</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJETS ================= -->
+    <section class="section" id="projets">
+      <div class="container">
+        <p class="section-tag reveal">// Projets &amp; labs</p>
+        <h2 class="section-title reveal">Mes projets réels</h2>
+        <p class="section-intro reveal">Des projets personnels et de formation qui m'ont fait pratiquer les systèmes, les réseaux et la virtualisation.</p>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les projets">
+          <button class="filter-btn active" data-filter="tous">Tous</button>
+          <button class="filter-btn" data-filter="systemes">Systèmes</button>
+          <button class="filter-btn" data-filter="reseaux">Réseaux</button>
+          <button class="filter-btn" data-filter="securite">Cybersécurité</button>
+        </div>
+
+        <div class="cards-grid projects-grid">
+          <article class="card project-card reveal" data-category="systemes reseaux securite">
+            <div class="project-head"><span class="project-cat">Homelab</span><span class="project-icon">&gt;_</span></div>
+            <h3>Homelab personnel</h3>
+            <p>Laboratoire personnel pour expérimenter et tester en conditions réelles : systèmes Linux et Windows, services réseau, virtualisation et sécurisation des accès.</p>
+            <ul class="tags"><li>Homelab</li><li>Linux</li><li>Réseaux</li><li>Lab</li></ul>
+            <a class="project-link" href="https://github.com/CamIT-bzh" target="_blank" rel="noopener">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card project-card reveal" data-category="systemes reseaux">
+            <div class="project-head"><span class="project-cat">Virtualisation</span><span class="project-icon">&gt;_</span></div>
+            <h3>Hyperviseur Proxmox VE</h3>
+            <p>Mise en place d'un hyperviseur Proxmox VE pour héberger plusieurs machines virtuelles, tester des configurations et apprendre l'administration d'infrastructures virtualisées.</p>
+            <ul class="tags"><li>Proxmox VE</li><li>Virtualisation</li><li>Machines virtuelles</li></ul>
+            <a class="project-link" href="https://github.com/CamIT-bzh" target="_blank" rel="noopener">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card project-card reveal" data-category="systemes">
+            <div class="project-head"><span class="project-cat">Hardware</span><span class="project-icon">&gt;_</span></div>
+            <h3>Montage PC</h3>
+            <p>Assemblage d'un PC de bureau : choix et installation des composants, montage, installation du système et vérification du fonctionnement.</p>
+            <ul class="tags"><li>Montage PC</li><li>Hardware</li><li>Installation OS</li><li>Diagnostic</li></ul>
+            <a class="project-link" href="https://github.com/CamIT-bzh" target="_blank" rel="noopener">Voir sur GitHub →</a>
+          </article>
+
+          <article class="card project-card reveal" data-category="systemes">
+            <div class="project-head"><span class="project-cat">Web</span><span class="project-icon">&gt;_</span></div>
+            <h3>Sites web</h3>
+            <p>Création de sites web en HTML, CSS et JavaScript, dont ce portfolio, ainsi qu'une page affichant des publications Instagram et Facebook.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub</li></ul>
+            <a class="project-link" href="https://github.com/CamIT-bzh" target="_blank" rel="noopener">Voir sur GitHub →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARCOURS ================= -->
+    <section class="section section-alt" id="parcours">
+      <div class="container">
+        <p class="section-tag reveal">// Parcours</p>
+        <h2 class="section-title reveal">Ma reconversion, étape par étape</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-date">En cours</span>
+            <div class="card timeline-card">
+              <h3>Formation Administration Systèmes &amp; Réseaux — option Cybersécurité</h3>
+              <p><strong>O'clock formation</strong> — Administration Linux &amp; Windows, réseaux, virtualisation et cybersécurité. Travaux pratiques en lab.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">Projets personnels</span>
+            <div class="card timeline-card">
+              <h3>Homelab, Proxmox, montage PC et sites web</h3>
+              <p>Mise en place d'un homelab avec virtualisation Proxmox VE, assemblage de PC et création de sites web en HTML/CSS/JavaScript pour pratiquer au quotidien.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">Spécialisation</span>
+            <div class="card timeline-card">
+              <h3>Orientation cybersécurité</h3>
+              <p>Approfondissement des bonnes pratiques de sécurisation : pare-feu, durcissement des systèmes, principe du moindre privilège et veille sur les menaces.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-date">Reconversion</span>
+            <div class="card timeline-card">
+              <h3>Reconversion professionnelle vers l'informatique</h3>
+              <p>Changement d'orientation vers l'administration des systèmes et des réseaux, avec les compétences transférables que j'en garde : rigueur, méthode, résolution de problèmes et apprentissage en continu.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="section-tag reveal">// Services</p>
+        <h2 class="section-title reveal">Ce que je peux faire pour vous</h2>
+        <p class="section-intro reveal">Prestations possibles en freelance, en stage ou dans le cadre d'une formation. Tarifs sur demande.</p>
+
+        <div class="cards-grid">
+          <article class="card service-card reveal">
+            <div class="skill-icon">01</div>
+            <h3>Installation &amp; configuration</h3>
+            <p>Installation de postes et serveurs, Windows / Linux, comptes utilisateurs, imprimantes et logiciels.</p>
+          </article>
+          <article class="card service-card reveal">
+            <div class="skill-icon">02</div>
+            <h3>Dépannage réseau &amp; support</h3>
+            <p>Diagnostic de connectivité, DNS/DHCP, partage de fichiers, assistance à distance et documentation.</p>
+          </article>
+          <article class="card service-card reveal">
+            <div class="skill-icon">03</div>
+            <h3>Sécurisation &amp; sauvegarde</h3>
+            <p>Durcissement de base, pare-feu, mises à jour, stratégie de sauvegarde et bonnes pratiques utilisateurs.</p>
+          </article>
+          <article class="card service-card reveal">
+            <div class="skill-icon">04</div>
+            <h3>Automatisation de tâches</h3>
+            <p>Scripts Bash / PowerShell pour sauvegardes, inventaires et tâches répétitives sur postes et serveurs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-tag reveal">// Contact</p>
+        <h2 class="section-title reveal">Travaillons ensemble</h2>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <p>Une opportunité, un projet, une question sur mon parcours ? Écrivez-moi, je réponds sous 48 h.</p>
+            <ul class="contact-list">
+              <li><strong>E-mail :</strong> <a href="mailto:camille.it@proton.me">camille.it@proton.me</a></li>
+              <li><strong>Localisation :</strong> Brest (29), France</li>
+              <li><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/camille-nicolas-95bba0124" target="_blank" rel="noopener">linkedin.com/in/camille-nicolas-95bba0124</a></li>
+              <li><strong>GitHub :</strong> <a href="https://github.com/CamIT-bzh" target="_blank" rel="noopener">github.com/CamIT-bzh</a></li>
+            </ul>
+          </div>
+
+          <!-- Formulaire de démonstration : à brancher sur un service (Formspree, Netlify Forms…)
+               ou à remplacer par un lien mailto: — voir README.md -->
+          <form class="card contact-form reveal" id="contactForm">
+            <label for="nom">Votre nom</label>
+            <input id="nom" name="nom" type="text" required placeholder="Jean Dupont">
+            <label for="email">Votre e-mail</label>
+            <input id="email" name="email" type="email" required placeholder="vous@exemple.fr">
+            <label for="sujet">Sujet</label>
+            <input id="sujet" name="sujet" type="text" placeholder="Stage, projet, question…">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Bonjour…"></textarea>
+            <button class="btn btn-primary" type="submit">Envoyer le message</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Camille Nicolas — Brest (29) · Administrateur Systèmes &amp; Réseaux, option Cybersécurité.</p>
+      <p><a href="#accueil">Retour en haut ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
