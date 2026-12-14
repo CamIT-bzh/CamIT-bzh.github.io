@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
     "$ ls competences/",
     "windows-server  linux  reseaux  proxmox  docker",
     "$ ./statut",
-    "=> En formation O'clock — recherche de stage (350 h)",
+    "=> Stage du 14/06/2027 au 01/11/2027 — Brest et environs",
     "$ echo \"Bienvenue sur mon portfolio !\""
   ];
   var lineIndex = 0, charIndex = 0;
